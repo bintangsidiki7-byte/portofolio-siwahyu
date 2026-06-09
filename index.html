@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Wahyudin Kabba</title>
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        sage: {
+                            50: '#f4f7f4',
+                            100: '#e3ebe3',
+                            200: '#c7d9c8',
+                            300: '#9ebf9f',
+                            400: '#739f75',
+                            500: '#528254',
+                            600: '#3e6640',
+                            700: '#335235',
+                            800: '#2a422d',
+                            900: '#233725',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* Custom subtle animation */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-sage-50 text-sage-900 font-sans antialiased min-h-screen flex flex-col selection:bg-sage-300 selection:text-sage-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/70 backdrop-blur-md border-b border-sage-200/50">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-sage-800 tracking-wide flex items-center gap-2">
+                <i data-lucide="leaf" class="w-5 h-5 text-sage-500"></i>
+                Wahyudin.
+            </a>
+            <div class="hidden md:flex gap-8 text-sm font-medium text-sage-600">
+                <a href="#beranda" class="hover:text-sage-900 transition-colors">Beranda</a>
+                <a href="#tentang" class="hover:text-sage-900 transition-colors">Tentang Saya</a>
+                <a href="#keahlian" class="hover:text-sage-900 transition-colors">Keahlian</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-sage-800" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-sage-100 absolute w-full">
+            <div class="flex flex-col px-6 py-4 gap-4 text-sm font-medium text-sage-600">
+                <a href="#beranda" class="hover:text-sage-900">Beranda</a>
+                <a href="#tentang" class="hover:text-sage-900">Tentang Saya</a>
+                <a href="#keahlian" class="hover:text-sage-900">Keahlian</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow flex flex-col items-center pt-24 pb-12">
+        
+        <!-- Hero Section -->
+        <section id="beranda" class="w-full max-w-5xl px-6 py-12 md:py-24 flex flex-col-reverse md:flex-row items-center justify-between gap-12">
+            <div class="flex-1 text-center md:text-left space-y-6">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-sage-200/50 text-sage-700 text-sm font-medium mb-2">
+                    <span class="w-2 h-2 rounded-full bg-sage-500 animate-pulse"></span>
+                    Selamat Datang
+                </div>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-sage-900">
+                    Halo, Saya <br/>
+                    <span class="text-sage-600">Wahyudin Kabba</span>
+                </h1>
+                <p class="text-sage-600 text-lg md:text-xl max-w-lg mx-auto md:mx-0 leading-relaxed">
+                    Mahasiswa semester 4 di Universitas Ichsan Gorontalo (Angkatan 2024) dan seorang freelance di kedai kecil. Saya memiliki sifat sabar, disiplin, dan passion di bidang bela diri Silat.
+                </p>
+                <div class="pt-4 flex flex-col sm:flex-row items-center gap-4 justify-center md:justify-start">
+                    <a href="#tentang" class="px-8 py-3 rounded-full bg-sage-700 text-white font-medium hover:bg-sage-800 transition-colors shadow-lg shadow-sage-700/30 flex items-center gap-2">
+                        Kenal Lebih Jauh
+                        <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="flex-1 flex justify-center md:justify-end relative">
+                <!-- Dekorasi Background Foto -->
+                <div class="absolute w-64 h-64 md:w-80 md:h-80 bg-sage-300/30 rounded-full blur-3xl -z-10 animate-float"></div>
+                
+                <div class="relative w-64 h-64 md:w-80 md:h-80">
+                    <!-- Foto Profil -->
+                    <!-- Catatan: Untuk penggunaan nyata, ganti src dengan path file foto Anda yang sebenarnya (misal: images/foto-alam.jpg) -->
+                    <img 
+                        src="WhatsApp Image 2026-06-09 at 03.44.15.jpeg" 
+                        onerror="this.src='https://ui-avatars.com/api/?name=Wahyudin+Kabba&background=9ebf9f&color=fff&size=512'"
+                        alt="Foto Wahyudin" 
+                        class="w-full h-full object-cover rounded-[2rem] shadow-2xl shadow-sage-900/10 border-4 border-white rotate-3 hover:rotate-0 transition-transform duration-500"
+                    >
+                    <!-- Floating Badge -->
+                    <div class="absolute -bottom-4 -left-4 md:-left-8 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-3 animate-float" style="animation-delay: 1s;">
+                        <div class="w-10 h-10 rounded-full bg-sage-100 flex items-center justify-center text-sage-600">
+                            <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-sage-500 font-medium">Mahasiswa</p>
+                            <p class="text-sm font-bold text-sage-800">Aktif</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tentang Saya Section -->
+        <section id="tentang" class="w-full max-w-4xl px-6 py-20">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-sage-900 inline-block relative">
+                    Biodata Diri
+                    <span class="absolute bottom-0 left-0 w-full h-1 bg-sage-300 rounded-full -z-10 translate-y-1"></span>
+                </h2>
+            </div>
+            
+            <div class="bg-white rounded-3xl p-8 shadow-sm border border-sage-100/50">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-50 flex items-center justify-center text-sage-600 shrink-0">
+                                <i data-lucide="user" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-medium text-sage-500">Nama Lengkap</h3>
+                                <p class="text-lg font-semibold text-sage-900">Wahyudin Kabba</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-50 flex items-center justify-center text-sage-600 shrink-0">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-medium text-sage-500">Alamat</h3>
+                                <p class="text-lg font-semibold text-sage-900">Alam Bonepantai</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-50 flex items-center justify-center text-sage-600 shrink-0">
+                                <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-medium text-sage-500">Pendidikan</h3>
+                                <p class="text-lg font-semibold text-sage-900">Universitas Ichsan Gorontalo</p>
+                                <p class="text-sm text-sage-600">Semester 4 (Masuk 2024)</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-50 flex items-center justify-center text-sage-600 shrink-0">
+                                <i data-lucide="coffee" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-medium text-sage-500">Aktivitas / Pekerjaan</h3>
+                                <p class="text-lg font-semibold text-sage-900">Freelance</p>
+                                <p class="text-sm text-sage-600">Di sebuah kedai kecil</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Keahlian Section -->
+        <section id="keahlian" class="w-full max-w-4xl px-6 py-12">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-sage-900 inline-block relative">
+                    Keahlian & Minat
+                    <span class="absolute bottom-0 left-0 w-full h-1 bg-sage-300 rounded-full -z-10 translate-y-1"></span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Skill Card 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-sage-100 hover:shadow-md hover:-translate-y-1 transition-all text-center group">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-sage-100 flex items-center justify-center text-sage-700 mb-4 group-hover:bg-sage-600 group-hover:text-white transition-colors">
+                        <i data-lucide="swords" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-sage-900 mb-2">Pencak Silat</h3>
+                    <p class="text-sage-600 text-sm">
+                        Memiliki kemampuan dan dedikasi dalam seni bela diri tradisional Indonesia.
+                    </p>
+                </div>
+
+                <!-- Skill Card 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-sage-100 hover:shadow-md hover:-translate-y-1 transition-all text-center group">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-sage-100 flex items-center justify-center text-sage-700 mb-4 group-hover:bg-sage-600 group-hover:text-white transition-colors">
+                        <i data-lucide="book-open" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-sage-900 mb-2">Membaca Al-Quran</h3>
+                    <p class="text-sage-600 text-sm">
+                        Mampu membaca Al-Quran dengan baik dan menjadikannya pedoman hidup.
+                    </p>
+                </div>
+
+                <!-- Skill Card 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-sage-100 hover:shadow-md hover:-translate-y-1 transition-all text-center group">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-sage-100 flex items-center justify-center text-sage-700 mb-4 group-hover:bg-sage-600 group-hover:text-white transition-colors">
+                        <i data-lucide="shield-check" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-sage-900 mb-2">Sabar & Disiplin</h3>
+                    <p class="text-sage-600 text-sm">
+                        Memiliki karakter yang tenang, sabar, serta mengutamakan kedisiplinan dalam setiap aktivitas.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-sage-200 mt-auto py-8">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p class="text-sage-500 text-sm font-medium">
+                &copy; 2026 Wahyudin Kabba. All rights reserved.
+            </p>
+            <div class="flex gap-4 text-sage-400">
+                <a href="#" class="hover:text-sage-600 transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                <a href="#" class="hover:text-sage-600 transition-colors"><i data-lucide="mail" class="w-5 h-5"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
